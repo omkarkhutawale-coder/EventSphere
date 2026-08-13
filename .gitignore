@@ -1,4 +1,4 @@
-# Frontend
+# Frontend dependencies
 eventsphere frontend/node_modules/
 eventsphere frontend/dist/
 
@@ -7,7 +7,7 @@ eventsphere frontend/dist/
 **/.env
 *.env
 
-# Maven
+# Maven build files
 eventsphere-payment-service/target/
 **/target/
 
