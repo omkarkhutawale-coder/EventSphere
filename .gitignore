@@ -1,0 +1,25 @@
+# Frontend
+eventsphere frontend/node_modules/
+eventsphere frontend/dist/
+
+# Environment / secrets
+.env
+**/.env
+*.env
+
+# Maven
+eventsphere-payment-service/target/
+**/target/
+
+# Eclipse
+.metadata/
+.classpath
+.factorypath
+.settings/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

@@ -1,0 +1,155 @@
+"vendors": [
+  {
+    "id": 1,
+    "name": "Royal Photography",
+    "categoryId": 1,
+    "city": "Pune",
+    "price": 15000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/400/250?random=1"
+  },
+  {
+    "id": 2,
+    "name": "Dream Clicks Studio",
+    "categoryId": 1,
+    "city": "Mumbai",
+    "price": 18000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/400/250?random=2"
+  },
+  {
+    "id": 3,
+    "name": "Perfect Memories",
+    "categoryId": 1,
+    "city": "Nashik",
+    "price": 14000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/400/250?random=3"
+  },
+  {
+    "id": 4,
+    "name": "Food Paradise",
+    "categoryId": 2,
+    "city": "Pune",
+    "price": 600,
+    "rating": 4.8,
+    "image": "https://picsum.photos/400/250?random=4"
+  },
+  {
+    "id": 5,
+    "name": "Royal Catering",
+    "categoryId": 2,
+    "city": "Nagpur",
+    "price": 750,
+    "rating": 4.5,
+    "image": "https://picsum.photos/400/250?random=5"
+  },
+  {
+    "id": 6,
+    "name": "Taste Makers",
+    "categoryId": 2,
+    "city": "Mumbai",
+    "price": 800,
+    "rating": 4.9,
+    "image": "https://picsum.photos/400/250?random=6"
+  },
+  {
+    "id": 7,
+    "name": "Dream Decoration",
+    "categoryId": 3,
+    "city": "Pune",
+    "price": 25000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/400/250?random=7"
+  },
+  {
+    "id": 8,
+    "name": "Elegant Decor",
+    "categoryId": 3,
+    "city": "Kolhapur",
+    "price": 22000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/400/250?random=8"
+  },
+  {
+    "id": 9,
+    "name": "Magic Events",
+    "categoryId": 3,
+    "city": "Pune",
+    "price": 28000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/400/250?random=9"
+  },
+  {
+    "id": 10,
+    "name": "DJ Rockstar",
+    "categoryId": 4,
+    "city": "Mumbai",
+    "price": 12000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/400/250?random=10"
+  },
+  {
+    "id": 11,
+    "name": "DJ Thunder",
+    "categoryId": 4,
+    "city": "Pune",
+    "price": 10000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/400/250?random=11"
+  },
+  {
+    "id": 12,
+    "name": "Royal Palace",
+    "categoryId": 5,
+    "city": "Pune",
+    "price": 120000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/400/250?random=12"
+  },
+  {
+    "id": 13,
+    "name": "Green Valley Resort",
+    "categoryId": 5,
+    "city": "Lonavala",
+    "price": 95000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/400/250?random=13"
+  },
+  {
+    "id": 14,
+    "name": "Grand Celebration Hall",
+    "categoryId": 5,
+    "city": "Nashik",
+    "price": 85000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/400/250?random=14"
+  },
+  {
+    "id": 15,
+    "name": "Wedding Dreams",
+    "categoryId": 7,
+    "city": "Pune",
+    "price": 50000,
+    "rating": 4.9,
+    "image": "https://picsum.photos/400/250?random=15"
+  },
+  {
+    "id": 16,
+    "name": "Birthday Experts",
+    "categoryId": 6,
+    "city": "Mumbai",
+    "price": 20000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/400/250?random=16"
+  },
+  {
+    "id": 17,
+    "name": "Party Hub",
+    "categoryId": 8,
+    "city": "Pune",
+    "price": 18000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/400/250?random=17"
+  }
+]v
