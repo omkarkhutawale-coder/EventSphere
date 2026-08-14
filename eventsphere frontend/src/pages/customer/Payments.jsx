@@ -126,13 +126,15 @@ const Payments = () => {
 
   const [confirmModalStage, setConfirmModalStage] = useState("confirming");
 
-  const completePaymentSuccess = async (txnId, mode) => {
+  const completePaymentSuccess = async (txnId, mode, orderId = null) => {
     try {
       await paymentService.processPayment({
         bookingId: Number(bookingId),
         amount: Number(amount),
         mode: mode,
         transactionId: txnId,
+        razorpayOrderId: orderId,
+        orderId: orderId,
       });
     } catch (payErr) {
       console.log("Payment Microservice notice:", payErr);
@@ -181,7 +183,7 @@ const Payments = () => {
 
     let orderData = null;
     try {
-      orderData = await paymentService.createRazorpayOrder(amount);
+      orderData = await paymentService.createRazorpayOrder(amount, bookingId);
     } catch (e) {
       console.warn("Order creation notice:", e);
     }
@@ -198,7 +200,7 @@ const Payments = () => {
     } catch (e) {}
 
     const activeMode = rzpSubTab === "netbanking" ? "NET_BANKING" : rzpSubTab === "upi" ? "UPI" : rzpSubTab === "cards" ? "CARD" : "RAZORPAY";
-    await completePaymentSuccess(txnId, activeMode);
+    await completePaymentSuccess(txnId, activeMode, orderId);
   };
 
   const handleProcessPayment = async (e) => {
